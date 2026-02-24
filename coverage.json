@@ -1,0 +1,75 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-24T20:49:56.699Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 3,
+    "implemented": 3,
+    "items": [
+      {
+        "id": "REQ-19",
+        "summary": "Update the Team section (Team.tsx) to replace all 7 team member portrait images with the newly uploaded photos mapped in order: member 1 (Advait Bansal) → 01.png, member 2 (Apaar Agrawal) → 02.png, member 3 (Avani Khurana) → 03.png, member 4 (Ishan Shukla) → 04.png, member 5 (Maitreyi Rathore) → 05.png, member 6 (Chahat Suneja) → 06.png, member 7 (Auditya Sheoran) → 07.png. All photos must be saved to frontend/public/assets/generated/ and referenced as static assets. Retain all existing card styling: circular/rounded portrait frames, bold serif name, light sans-serif italic designation, gold accent treatments, hover effects, and the responsive grid layout.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Team.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Team.tsx"
+        ]
+      },
+      {
+        "id": "REQ-20",
+        "summary": "Process the uploaded firm logo (image-1.png — the gold geometric house/building mark) by removing its white background so it renders as a transparent-background PNG. Integrate this logo into the Navbar (left side, alongside or replacing the AEVUM ATELIER wordmark text), the Footer (alongside the wordmark), and the Hero section (above or alongside the studio name) wherever it fits the existing minimal luxury aesthetic. The logo must be saved to frontend/public/assets/generated/logo-transparent.png and rendered as a static asset. Logo size should be proportional and not visually dominant — treat it as a refined brand mark.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Navbar.tsx",
+          "frontend/src/components/Footer.tsx",
+          "frontend/src/components/Hero.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Navbar.tsx",
+          "frontend/src/components/Footer.tsx",
+          "frontend/src/components/Hero.tsx"
+        ]
+      },
+      {
+        "id": "REQ-21",
+        "summary": "Update the studio address in the Contact section (Contact.tsx) from the current placeholder address to the real address: 'A/111, Sector 55, Gurugram, Haryana'. This update must apply to the address display element within the Contact section's contact detail rows.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Contact.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Contact.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/public/assets/generated/logo-transparent.dim_400x300.png",
+    "frontend/public/assets/generated/team-advait.dim_400x400.png",
+    "frontend/public/assets/generated/team-apaar.dim_400x400.png",
+    "frontend/public/assets/generated/team-auditya.dim_400x400.png",
+    "frontend/public/assets/generated/team-avani.dim_400x400.png",
+    "frontend/public/assets/generated/team-chahat.dim_400x400.png",
+    "frontend/public/assets/generated/team-ishan.dim_400x400.png",
+    "frontend/public/assets/generated/team-maitreyi.dim_400x400.png",
+    "frontend/src/components/Contact.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/Hero.tsx",
+    "frontend/src/components/Navbar.tsx",
+    "frontend/src/components/Team.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

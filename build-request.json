@@ -1,0 +1,97 @@
+{
+  "kind": "build_request",
+  "title": "Update team photos, add firm logo, and update studio address",
+  "projectName": "Aevum Atelier",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-19",
+      "text": "Update the Team section (Team.tsx) to replace all 7 team member portrait images with the newly uploaded photos mapped in order: member 1 (Advait Bansal) → 01.png, member 2 (Apaar Agrawal) → 02.png, member 3 (Avani Khurana) → 03.png, member 4 (Ishan Shukla) → 04.png, member 5 (Maitreyi Rathore) → 05.png, member 6 (Chahat Suneja) → 06.png, member 7 (Auditya Sheoran) → 07.png. All photos must be saved to frontend/public/assets/generated/ and referenced as static assets. Retain all existing card styling: circular/rounded portrait frames, bold serif name, light sans-serif italic designation, gold accent treatments, hover effects, and the responsive grid layout.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "change the photo of every again i m uploading new photos order wise"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 7 team member cards display the correct newly uploaded portrait photo matched by order (01.png through 07.png)",
+        "Portrait images are stored in frontend/public/assets/generated/ and served as static assets",
+        "Circular/rounded portrait frames, bold serif names, and italic designations remain unchanged",
+        "Gold accent treatments and hover effects remain intact",
+        "Responsive grid (4-col desktop, 3-col large tablet, 2-col tablet, 1-col mobile) is preserved"
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Process the uploaded firm logo (image-1.png — the gold geometric house/building mark) by removing its white background so it renders as a transparent-background PNG. Integrate this logo into the Navbar (left side, alongside or replacing the AEVUM ATELIER wordmark text), the Footer (alongside the wordmark), and the Hero section (above or alongside the studio name) wherever it fits the existing minimal luxury aesthetic. The logo must be saved to frontend/public/assets/generated/logo-transparent.png and rendered as a static asset. Logo size should be proportional and not visually dominant — treat it as a refined brand mark.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "add logo of h efirm at the start too where ever its suitable",
+          "just remove the white bg from logo and than use"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The firm logo (gold geometric mark) is displayed with a transparent background — no white box visible",
+        "Logo appears in the Navbar on the left side alongside or replacing the wordmark text",
+        "Logo appears in the Footer alongside the copyright/wordmark area",
+        "Logo appears in the Hero section in a suitable position (e.g., above the AEVUM ATELIER heading)",
+        "Logo is stored at frontend/public/assets/generated/logo-transparent.png and served as a static asset",
+        "Logo renders correctly on both deep green (#1F3A2E) and off-white (#F5F2ED) backgrounds due to transparent background",
+        "Logo size is proportional — not oversized or visually dominant"
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "text": "Update the studio address in the Contact section (Contact.tsx) from the current placeholder address to the real address: 'A/111, Sector 55, Gurugram, Haryana'. This update must apply to the address display element within the Contact section's contact detail rows.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "the updated adress",
+          "A/111, Sector 55, Gurugram Haryana"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The Contact section displays the address 'A/111, Sector 55, Gurugram, Haryana'",
+        "No other contact details (phone, email, website) are altered",
+        "Address text color and styling remain consistent with the existing white/gold Contact section design"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not alter any team member names or designations — only replace the portrait images",
+    "Logo must use the uploaded image-1.png as source; do not generate a new logo",
+    "All images must be served as static assets from frontend/public/assets/generated/ — no backend involvement",
+    "Preserve all existing section layouts, color palette, typography, and hover/animation effects"
+  ],
+  "nonGoals": [
+    "Redesigning any section other than updating photos, logo placement, and address",
+    "Adding new sections or removing existing ones",
+    "Changing team member names or designations",
+    "Modifying the Services, About, Hero content (beyond logo placement), or any other section content"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Transparent-background version of the gold geometric building/house logo mark — clean gold color on fully transparent background (logo-transparent.dim_400x300.png)"
+    ],
+    "edits": [
+      "Remove white background from the gold geometric logo mark, preserve gold color and shape (image-1.png > logo-transparent.dim_400x300.png)",
+      "Crop and optimize portrait for team member 1 Advait Bansal, square crop centered on face (01.png > team-advait.dim_400x400.png)",
+      "Crop and optimize portrait for team member 2 Apaar Agrawal, square crop centered on face (02.png > team-apaar.dim_400x400.png)",
+      "Crop and optimize portrait for team member 3 Avani Khurana, square crop centered on face (03.png > team-avani.dim_400x400.png)",
+      "Crop and optimize portrait for team member 4 Ishan Shukla, square crop centered on face (04.png > team-ishan.dim_400x400.png)",
+      "Crop and optimize portrait for team member 5 Maitreyi Rathore, square crop centered on face (05.png > team-maitreyi.dim_400x400.png)",
+      "Crop and optimize portrait for team member 6 Chahat Suneja, square crop centered on face (06.png > team-chahat.dim_400x400.png)",
+      "Crop and optimize portrait for team member 7 Auditya Sheoran, square crop centered on face (07.png > team-auditya.dim_400x400.png)"
+    ]
+  }
+}

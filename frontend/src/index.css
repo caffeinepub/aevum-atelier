@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.25rem;
+
+    /* Brand palette */
+    --deep-green-raw: 0.245 0.062 155;
+    --gold-raw: 0.72 0.09 75;
+    --off-white-raw: 0.97 0.012 80;
+    --charcoal-raw: 0.22 0.01 60;
+
+    /* Shadcn tokens mapped to brand */
+    --background: 0.97 0.012 80;
+    --foreground: 0.22 0.01 60;
+    --card: 0.97 0.012 80;
+    --card-foreground: 0.22 0.01 60;
+    --popover: 0.97 0.012 80;
+    --popover-foreground: 0.22 0.01 60;
+    --primary: 0.245 0.062 155;
+    --primary-foreground: 0.97 0.012 80;
+    --secondary: 0.93 0.015 80;
+    --secondary-foreground: 0.245 0.062 155;
+    --muted: 0.93 0.015 80;
+    --muted-foreground: 0.5 0.02 60;
+    --accent: 0.72 0.09 75;
+    --accent-foreground: 0.245 0.062 155;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.88 0.015 80;
+    --input: 0.88 0.015 80;
+    --ring: 0.72 0.09 75;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.245 0.062 155;
+    --sidebar-foreground: 0.97 0.012 80;
+    --sidebar-primary: 0.72 0.09 75;
+    --sidebar-primary-foreground: 0.245 0.062 155;
+    --sidebar-accent: 0.3 0.055 155;
+    --sidebar-accent-foreground: 0.97 0.012 80;
+    --sidebar-border: 0.3 0.055 155;
+    --sidebar-ring: 0.72 0.09 75;
+  }
+
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', serif;
+  }
+}
+
+@layer components {
+  .section-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+  }
+
+  .serif-heading {
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .gold-btn {
+    display: inline-block;
+    border: 1px solid oklch(0.72 0.09 75);
+    color: oklch(0.72 0.09 75);
+    padding: 0.75rem 2.5rem;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    transition: background-color 0.4s ease, color 0.4s ease;
+    cursor: pointer;
+    background: transparent;
+  }
+
+  .gold-btn:hover {
+    background-color: oklch(0.72 0.09 75);
+    color: oklch(0.245 0.062 155);
+  }
+
+  .fade-in-section {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .fade-in-section.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .project-name-link {
+    position: relative;
+    display: inline-block;
+  }
+
+  .project-name-link::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: oklch(0.72 0.09 75);
+    transition: width 0.4s ease;
+  }
+
+  .project-name-link:hover::after {
+    width: 100%;
+  }
+
+  .nav-link {
+    position: relative;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+  }
+
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: oklch(0.72 0.09 75);
+    transition: width 0.3s ease;
+  }
+
+  .nav-link:hover::after {
+    width: 100%;
+  }
+}

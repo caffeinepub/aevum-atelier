@@ -1,0 +1,61 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-team-section-team-tsx-to-replace-all-7-team-member-portrait-images-with-the-newly-uploaded-photos-mapped-in-order-member-1-advait-bansal-01-png-member-2-apaar-agrawal-02-png-member-3-avani-khurana-03-png-member-4-ishan-shukla-04-png-member-5-maitreyi-rathore-05-png-member-6-chahat-suneja-06-png-member-7-auditya-sheoran-07-png-all-photos-must-be-saved-to-frontend-public-assets-generated-and-referenced-as-static-assets-retain-all-existing-card-styling-circular-rounded-portrait-frames-bold-serif-name-light-sans-serif-italic-designation-gold-accent-treatments-hover-effects-and-the-responsive-grid-layout",
+      "featureTitle": "Update the Team section (Team.tsx) to replace all 7 team member portrait images with the newly uploaded photos mapped in order: member 1 (Advait Bansal) → 01.png, member 2 (Apaar Agrawal) → 02.png, member 3 (Avani Khurana) → 03.png, member 4 (Ishan Shukla) → 04.png, member 5 (Maitreyi Rathore) → 05.png, member 6 (Chahat Suneja) → 06.png, member 7 (Auditya Sheoran) → 07.png. All photos must be saved to frontend/public/assets/generated/ and referenced as static assets. Retain all existing card styling: circular/rounded portrait frames, bold serif name, light sans-serif italic designation, gold accent treatments, hover effects, and the responsive grid layout.",
+      "files": [
+        "frontend/src/components/Team.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-process-the-uploaded-firm-logo-image-1-png-the-gold-geometric-house-building-mark-by-removing-its-white-background-so-it-renders-as-a-transparent-background-png-integrate-this-logo-into-the-navbar-left-side-alongside-or-replacing-the-aevum-atelier-wordmark-text-the-footer-alongside-the-wordmark-and-the-hero-section-above-or-alongside-the-studio-name-wherever-it-fits-the-existing-minimal-luxury-aesthetic-the-logo-must-be-saved-to-frontend-public-assets-generated-logo-transparent-png-and-rendered-as-a-static-asset-logo-size-should-be-proportional-and-not-visually-dominant-treat-it-as-a-refined-brand-mark",
+      "featureTitle": "Process the uploaded firm logo (image-1.png — the gold geometric house/building mark) by removing its white background so it renders as a transparent-background PNG. Integrate this logo into the Navbar (left side, alongside or replacing the AEVUM ATELIER wordmark text), the Footer (alongside the wordmark), and the Hero section (above or alongside the studio name) wherever it fits the existing minimal luxury aesthetic. The logo must be saved to frontend/public/assets/generated/logo-transparent.png and rendered as a static asset. Logo size should be proportional and not visually dominant — treat it as a refined brand mark.",
+      "files": [
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/Hero.tsx",
+        "frontend/src/components/Navbar.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-20"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-studio-address-in-the-contact-section-contact-tsx-from-the-current-placeholder-address-to-the-real-address-a-111-sector-55-gurugram-haryana-this-update-must-apply-to-the-address-display-element-within-the-contact-section-s-contact-detail-rows",
+      "featureTitle": "Update the studio address in the Contact section (Contact.tsx) from the current placeholder address to the real address: 'A/111, Sector 55, Gurugram, Haryana'. This update must apply to the address display element within the Contact section's contact detail rows.",
+      "files": [
+        "frontend/src/components/Contact.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-21"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

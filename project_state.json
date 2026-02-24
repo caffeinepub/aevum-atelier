@@ -1,0 +1,297 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 11,
+  "summary": "Premium minimal architecture studio website for AEVUM ATELIER, a Gurugram-based firm. Features deep green (#1F3A2E) and muted gold (#C6A75E) color palette, elegant serif/sans-serif typography, and 8 sections: Hero, About, Specialisation, Featured Projects, Design Philosophy, Services, Meet the Team, and Contact. Brand personality is timeless, hospitality-focused, minimal luxury with no glassmorphism or startup UI styles.",
+  "architectural_notes": [
+    "Color palette: primary #1F3A2E deep green, accent #C6A75E muted gold, base warm off-white, text dark charcoal/deep green",
+    "Typography: elegant serif for headings, clean sans-serif for body, large letter-spacing for section titles",
+    "Design rules: no glassmorphism, no bright gradients, no startup/SaaS UI, no bright blues, white-space heavy grid layout"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Transparent-background version of the gold geometric building/house logo mark — clean gold color on fully transparent background (logo-transparent.dim_400x300.png)\n\n## Edit Images\n- Remove white background from the gold geometric logo mark, preserve gold color and shape (image-1.png > logo-transparent.dim_400x300.png)\n- Crop and optimize portrait for team member 1 Advait Bansal, square crop centered on face (01.png > team-advait.dim_400x400.png)\n- Crop and optimize portrait for team member 2 Apaar Agrawal, square crop centered on face (02.png > team-apaar.dim_400x400.png)\n- Crop and optimize portrait for team member 3 Avani Khurana, square crop centered on face (03.png > team-avani.dim_400x400.png)\n- Crop and optimize portrait for team member 4 Ishan Shukla, square crop centered on face (04.png > team-ishan.dim_400x400.png)\n- Crop and optimize portrait for team member 5 Maitreyi Rathore, square crop centered on face (05.png > team-maitreyi.dim_400x400.png)\n- Crop and optimize portrait for team member 6 Chahat Suneja, square crop centered on face (06.png > team-chahat.dim_400x400.png)\n- Crop and optimize portrait for team member 7 Auditya Sheoran, square crop centered on face (07.png > team-auditya.dim_400x400.png)",
+  "existing_features": [
+    {
+      "id": "feature-implement-a-sticky-minimal-navbar-with-the-aevum-atelier-logo-wordmark-on-the-left-elegant-serif-deep-green-on-off-white-or-gold-on-deep-green-depending-on-scroll-position-and-navigation-links-on-the-right-about-work-services-team-contact-navbar-should-be-subtle-on-scroll-no-heavy-drop-shadows-fully-responsive-collapses-to-a-minimal-hamburger-on-mobile",
+      "title": "Implement a sticky minimal navbar with the AEVUM ATELIER logo/wordmark on the left (elegant serif, deep green on off-white or gold on deep green depending on scroll position) and navigation links on the right: About | Work | Services | Team | Contact. Navbar should be subtle on scroll, no heavy drop shadows. Fully responsive — collapses to a minimal hamburger on mobile.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-full-screen-hero-section-with-a-deep-green-1f3a2e-background-overlaid-with-a-subtle-repeating-geometric-logo-diamond-pattern-at-5-8-opacity-centered-content-aevum-atelier-in-large-elegant-serif-built-for-eternity-tagline-in-tracked-uppercase-sans-serif-a-minimal-horizontal-gold-c6a75e-line-divider-and-subtext-architecture-is-not-bound-to-a-moment-in-time-it-carries-memory-responds-to-the-present-and-quietly-shapes-what-comes-next-below-an-outlined-gold-cta-button-labeled-view-our-work-entire-section-fades-in-slowly-on-page-load",
+      "title": "Build a full-screen Hero section with a deep green (#1F3A2E) background overlaid with a subtle repeating geometric logo/diamond pattern at 5–8% opacity. Centered content: 'AEVUM ATELIER' in large elegant serif, 'Built for Eternity' tagline in tracked uppercase sans-serif, a minimal horizontal gold (#C6A75E) line divider, and subtext: 'Architecture is not bound to a moment in time. It carries memory, responds to the present, and quietly shapes what comes next.' Below, an outlined gold CTA button labeled 'View Our Work'. Entire section fades in slowly on page load.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-an-about-section-with-a-split-two-column-layout-on-desktop-left-column-displays-a-generated-hospitality-style-arched-architectural-image-right-column-contains-the-brand-text-at-aevum-atelier-architecture-is-a-continuum-shaped-by-memory-context-and-the-future-we-design-spaces-that-are-not-merely-built-they-are-remembered-background-is-warm-textured-off-white-typography-is-editorial-serif-for-the-heading-and-clean-sans-serif-for-body-section-title-about-in-large-tracked-uppercase-stacks-to-single-column-on-mobile",
+      "title": "Build an About section with a split two-column layout on desktop: left column displays a generated hospitality-style arched architectural image, right column contains the brand text: 'At Aevum Atelier, architecture is a continuum shaped by memory, context, and the future. We design spaces that are not merely built — they are remembered.' Background is warm textured off-white. Typography is editorial serif for the heading and clean sans-serif for body. Section title 'ABOUT' in large tracked uppercase. Stacks to single column on mobile.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-specialisation-section-on-a-deep-green-1f3a2e-background-with-white-text-display-a-2-2-grid-4-blocks-each-containing-a-minimal-gold-line-style-svg-icon-a-bold-serif-heading-and-a-short-refined-description-the-four-specialisations-are-1-hospitality-architecture-crafting-environments-where-space-becomes-experience-2-interiors-experience-design-layering-materiality-light-and-memory-into-every-room-3-longevity-adaptability-planning-designing-structures-that-evolve-gracefully-with-time-4-concept-to-execution-design-from-the-first-sketch-to-the-final-detail-guided-by-intent-section-title-specialisations-in-tracked-uppercase-gold-grid-collapses-to-1-column-on-mobile",
+      "title": "Build a Specialisation section on a deep green (#1F3A2E) background with white text. Display a 2×2 grid (4 blocks) each containing a minimal gold line-style SVG icon, a bold serif heading, and a short refined description. The four specialisations are: (1) Hospitality Architecture — 'Crafting environments where space becomes experience'; (2) Interiors & Experience Design — 'Layering materiality, light, and memory into every room'; (3) Longevity & Adaptability Planning — 'Designing structures that evolve gracefully with time'; (4) Concept-to-Execution Design — 'From the first sketch to the final detail, guided by intent'. Section title 'SPECIALISATIONS' in tracked uppercase gold. Grid collapses to 1 column on mobile.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-featured-projects-section-using-a-masonry-style-grid-layout-populate-with-5-6-placeholder-projects-each-showing-a-large-generated-architectural-image-project-name-in-serif-location-and-year-on-hover-display-a-gold-underline-animation-beneath-the-project-name-no-heavy-animations-transitions-should-be-subtle-section-title-selected-works-in-tracked-uppercase-the-grid-adapts-to-2-columns-on-tablet-and-1-column-on-mobile",
+      "title": "Build a Featured Projects section using a masonry-style grid layout. Populate with 5–6 placeholder projects, each showing a large generated architectural image, project name in serif, location, and year. On hover, display a gold underline animation beneath the project name. No heavy animations — transitions should be subtle. Section title 'SELECTED WORKS' in tracked uppercase. The grid adapts to 2 columns on tablet and 1 column on mobile.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-design-philosophy-section-with-a-centered-layout-on-a-warm-off-white-background-display-the-quote-when-designed-with-intent-it-becomes-timeless-in-large-elegant-serif-typography-gold-decorative-quotation-marks-flank-the-quote-below-a-short-attribution-line-aevum-atelier-section-should-have-generous-top-and-bottom-padding-for-a-breathing-editorial-feel",
+      "title": "Build a Design Philosophy section with a centered layout on a warm off-white background. Display the quote: 'When designed with intent, it becomes timeless.' in large elegant serif typography. Gold decorative quotation marks flank the quote. Below, a short attribution line: '— AEVUM ATELIER'. Section should have generous top and bottom padding for a breathing, editorial feel.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-services-section-with-a-horizontal-layout-featuring-three-services-separated-by-thin-vertical-gold-c6a75e-dividers-1-signature-3d-renders-2-future-ready-architectural-design-3-architectural-concept-films-each-service-has-a-short-italic-serif-descriptor-line-below-the-title-background-is-warm-off-white-on-mobile-services-stack-vertically-with-horizontal-gold-dividers-between-them",
+      "title": "Build a Services section with a horizontal layout featuring three services separated by thin vertical gold (#C6A75E) dividers: (1) Signature 3D Renders, (2) Future-Ready Architectural Design, (3) Architectural Concept Films. Each service has a short italic serif descriptor line below the title. Background is warm off-white. On mobile, services stack vertically with horizontal gold dividers between them.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-meet-the-team-section-with-a-clean-grid-layout-populate-with-3-4-placeholder-team-members-each-shown-with-a-soft-square-to-rounded-or-circular-portrait-frame-using-generated-portrait-style-images-name-in-bold-serif-and-designation-in-light-sans-serif-italic-no-social-media-links-or-icons-section-title-our-team-in-tracked-uppercase-grid-is-3-4-columns-on-desktop-2-on-tablet-1-on-mobile",
+      "title": "Build a Meet the Team section with a clean grid layout. Populate with 3–4 placeholder team members, each shown with a soft square-to-rounded or circular portrait frame (using generated portrait-style images), name in bold serif, and designation in light sans-serif italic. No social media links or icons. Section title 'OUR TEAM' in tracked uppercase. Grid is 3–4 columns on desktop, 2 on tablet, 1 on mobile.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-contact-section-with-a-deep-green-1f3a2e-background-display-minimal-contact-details-in-warm-off-white-gold-text-phone-email-website-and-studio-address-gurugram-haryana-include-an-outlined-gold-button-labeled-start-a-conversation-below-the-contact-details-embed-a-minimal-placeholder-map-element-a-styled-rectangular-area-with-soft-green-tones-representing-the-studio-location-section-title-get-in-touch-in-tracked-uppercase-gold",
+      "title": "Build a Contact section with a deep green (#1F3A2E) background. Display minimal contact details in warm off-white / gold text: Phone, Email, Website, and Studio Address: 'Gurugram, Haryana'. Include an outlined gold button labeled 'Start a Conversation'. Below the contact details, embed a minimal placeholder map element (a styled rectangular area with soft green tones representing the studio location). Section title 'GET IN TOUCH' in tracked uppercase gold.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-deep-green-1f3a2e-footer-with-small-aevum-atelier-logo-wordmark-centered-or-left-aligned-a-copyright-line-2024-aevum-atelier-all-rights-reserved-and-minimal-links-about-work-contact-no-heavy-elements-thin-gold-top-border-separator",
+      "title": "Build a deep green (#1F3A2E) footer with: small AEVUM ATELIER logo/wordmark centered or left-aligned, a copyright line '© 2024 Aevum Atelier. All rights reserved.', and minimal links: About | Work | Contact. No heavy elements. Thin gold top border separator.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-smooth-scroll-behavior-site-wide-all-sections-fade-in-as-they-enter-the-viewport-using-an-intersection-observer-pattern-subtle-opacity-slight-upward-translate-transition-600ms-hover-effects-on-links-and-buttons-must-be-elegant-and-subdued-no-abrupt-color-flips-ensure-full-responsiveness-single-column-on-mobile-generous-padding-large-readable-typography-no-crowded-layout",
+      "title": "Implement smooth scroll behavior site-wide. All sections fade in as they enter the viewport using an Intersection Observer pattern (subtle opacity + slight upward translate transition, ~600ms). Hover effects on links and buttons must be elegant and subdued — no abrupt color flips. Ensure full responsiveness: single column on mobile, generous padding, large readable typography, no crowded layout.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-set-the-page-meta-title-to-aevum-atelier-built-for-eternity-and-meta-description-to-aevum-atelier-is-a-gurugram-based-architecture-studio-specializing-in-hospitality-architecture-interior-design-and-future-ready-architectural-planning-rooted-in-timeless-design-principles-apply-global-css-cormorant-garamond-or-a-similar-premium-serif-for-headings-inter-or-similar-clean-sans-serif-for-body-text-large-letter-spacing-0-15-0-25em-for-section-titles-base-text-color-dark-charcoal-2c2c2c-background-warm-off-white-f5f2ed",
+      "title": "Set the page meta title to 'AEVUM ATELIER — Built for Eternity' and meta description to: 'AEVUM ATELIER is a Gurugram-based architecture studio specializing in hospitality architecture, interior design, and future-ready architectural planning rooted in timeless design principles.' Apply global CSS: Cormorant Garamond or a similar premium serif for headings, Inter or similar clean sans-serif for body text, large letter-spacing (0.15–0.25em) for section titles, base text color dark charcoal (#2C2C2C), background warm off-white (#F5F2ED).",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-all-generated-static-images-hero-geometric-pattern-about-section-arch-image-project-grid-images-team-portrait-images-from-the-frontend-public-assets-generated-directory-as-static-assets-no-backend-involvement-for-image-serving",
+      "title": "Render all generated static images (hero geometric pattern, about section arch image, project grid images, team portrait images) from the frontend/public/assets/generated directory as static assets. No backend involvement for image serving.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-change-the-text-color-to-white-ffffff-for-the-following-specific-elements-across-the-site-1-the-hero-section-subtext-paragraph-at-section-1-div-3-div-4-p-1-2-all-four-description-paragraphs-inside-the-specialisation-section-grid-blocks-section-3-section-1-div-1-div-2-div-1-4-p-1-3-in-the-contact-section-the-paragraph-anchor-link-and-span-address-elements-inside-each-of-the-four-contact-detail-rows-phone-p-phone-a-email-p-email-a-address-p-address-span-map-p-1-map-p-2-at-section-8-section-1-div-1-div-2-div-1-div-1-div-1-4-4-the-footer-logo-wordmark-button-nav-link-buttons-nav-links-container-div-and-both-copyright-attribution-paragraphs-footer-div-1-div-1-button-1-footer-div-1-div-1-div-1-button-1-2-footer-div-1-div-1-div-1-footer-div-3-p-1-2",
+      "title": "Change the text color to white (`#FFFFFF`) for the following specific elements across the site: (1) the Hero section subtext paragraph at section[1]/div[3]/div[4]/p[1]; (2) all four description paragraphs inside the Specialisation section grid blocks (section[3]/section[1]/div[1]/div[2]/div[1–4]/p[1]); (3) in the Contact section — the paragraph, anchor link, and span/address elements inside each of the four contact detail rows (phone p, phone a, email p, email a, address p, address span, map p[1], map p[2]) at section[8]/section[1]/div[1]/div[2]/div[1]/div[1]/div[1–4]; (4) the footer logo/wordmark button, nav link buttons, nav links container div, and both copyright/attribution paragraphs (footer div[1]/div[1]/button[1], footer div[1]/div[1]/div[1]/button[1–2], footer div[1]/div[1]/div[1], footer div[3]/p[1–2]).",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-meet-the-team-section-section-7-team-tsx-to-display-7-team-members-instead-of-the-current-3-4-each-member-card-must-retain-the-existing-circular-rounded-portrait-frame-bold-serif-name-and-light-sans-serif-italic-designation-replace-the-existing-portrait-images-with-newly-generated-professional-portrait-style-placeholder-images-for-all-7-members-assign-7-distinct-placeholder-names-and-designations-e-g-principal-architect-design-director-senior-architect-interior-design-lead-concept-designer-project-manager-visualisation-specialist-the-grid-layout-must-adapt-4-columns-on-desktop-3-on-large-tablet-2-on-tablet-1-on-mobile-all-card-styling-hover-effects-and-gold-accent-treatments-must-remain-consistent-with-the-existing-design",
+      "title": "Update the Meet the Team section (section[7] / Team.tsx) to display 7 team members instead of the current 3–4. Each member card must retain the existing circular/rounded portrait frame, bold serif name, and light sans-serif italic designation. Replace the existing portrait images with newly generated professional portrait-style placeholder images for all 7 members. Assign 7 distinct placeholder names and designations (e.g., Principal Architect, Design Director, Senior Architect, Interior Design Lead, Concept Designer, Project Manager, Visualisation Specialist). The grid layout must adapt: 4 columns on desktop, 3 on large tablet, 2 on tablet, 1 on mobile. All card styling, hover effects, and gold accent treatments must remain consistent with the existing design.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-navbar-tsx-change-the-text-color-of-all-five-navigation-link-buttons-about-work-services-team-contact-identified-at-xpaths-html-1-body-1-div-1-div-1-nav-1-div-1-div-1-button-1-5-to-white-ffffff-these-are-the-desktop-nav-link-buttons-rendered-in-the-navbar-s-right-side-link-container-ensure-the-change-applies-both-in-the-default-top-of-page-and-scrolled-states-without-breaking-existing-hover-or-active-styles",
+      "title": "In Navbar.tsx, change the text color of all five navigation link buttons (About, Work, Services, Team, Contact) identified at XPaths /html[1]/body[1]/div[1]/div[1]/nav[1]/div[1]/div[1]/button[1–5] to white (#FFFFFF). These are the desktop nav link buttons rendered in the navbar's right-side link container. Ensure the change applies both in the default (top-of-page) and scrolled states without breaking existing hover or active styles.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-services-section-services-tsx-corresponding-to-xpath-html-1-body-1-div-1-div-1-section-6-section-1-with-a-completely-new-layout-and-content-replace-the-existing-three-service-horizontal-layout-with-the-following-structure-section-heading-what-we-offer-in-tracked-uppercase-gold-sub-label-services-in-serif-below-it-display-three-vertically-stacked-numbered-service-blocks-01-architectural-design-body-copy-we-provide-end-to-end-architectural-services-from-concept-development-to-construction-documentation-our-process-includes-site-analysis-feasibility-studies-schematic-design-design-development-detailed-working-drawings-and-coordination-with-consultants-to-ensure-seamless-execution-on-site-scope-list-concept-master-planning-schematic-design-design-development-working-drawings-construction-documentation-site-coordination-02-interior-architecture-spatial-design-body-copy-we-design-interior-environments-that-integrate-material-strategy-lighting-circulation-and-spatial-hierarchy-our-approach-ensures-cohesion-between-architecture-and-interiors-while-enhancing-functionality-and-experiential-quality-scope-list-interior-layout-planning-material-finish-selection-lighting-design-coordination-custom-furniture-design-detailed-interior-drawings-site-supervision-03-project-coordination-execution-support-body-copy-we-collaborate-closely-with-structural-engineers-mep-consultants-contractors-and-vendors-to-ensure-design-intent-is-accurately-realized-during-construction-our-involvement-extends-through-execution-to-maintain-quality-precision-and-timeline-integrity-scope-list-consultant-coordination-tender-documentation-boq-assistance-site-visits-inspections-design-clarifications-quality-control-guidance-each-block-should-show-the-number-in-gold-title-in-bold-serif-body-paragraph-in-clean-sans-serif-and-the-scope-items-as-a-clean-bulleted-or-dashed-list-maintain-warm-off-white-background-each-service-block-is-separated-by-a-thin-gold-horizontal-divider-layout-is-fully-responsive",
+      "title": "Redesign the Services section (Services.tsx, corresponding to XPath /html[1]/body[1]/div[1]/div[1]/section[6]/section[1]) with a completely new layout and content. Replace the existing three-service horizontal layout with the following structure: Section heading 'WHAT WE OFFER' in tracked uppercase gold, sub-label 'Services' in serif below it. Display three vertically stacked numbered service blocks:\n\n01 — Architectural Design: Body copy 'We provide end-to-end architectural services from concept development to construction documentation. Our process includes site analysis, feasibility studies, schematic design, design development, detailed working drawings, and coordination with consultants to ensure seamless execution on site.' Scope list: Concept & master planning / Schematic design / Design development / Working drawings / Construction documentation / Site coordination.\n\n02 — Interior Architecture & Spatial Design: Body copy 'We design interior environments that integrate material strategy, lighting, circulation, and spatial hierarchy. Our approach ensures cohesion between architecture and interiors while enhancing functionality and experiential quality.' Scope list: Interior layout planning / Material & finish selection / Lighting design coordination / Custom furniture design / Detailed interior drawings / Site supervision.\n\n03 — Project Coordination & Execution Support: Body copy 'We collaborate closely with structural engineers, MEP consultants, contractors, and vendors to ensure design intent is accurately realized during construction. Our involvement extends through execution to maintain quality, precision, and timeline integrity.' Scope list: Consultant coordination / Tender documentation / BOQ assistance / Site visits & inspections / Design clarifications / Quality control guidance.\n\nEach block should show the number in gold, title in bold serif, body paragraph in clean sans-serif, and the scope items as a clean bulleted or dashed list. Maintain warm off-white background. Each service block is separated by a thin gold horizontal divider. Layout is fully responsive.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-team-section-team-tsx-corresponding-to-xpath-html-1-body-1-div-1-div-1-section-7-section-1-to-display-the-following-7-real-team-members-with-their-actual-names-designations-and-individual-portrait-images-extracted-from-the-uploaded-group-photo-image-png-1-advait-bansal-principal-architect-top-left-portrait-in-uploaded-image-2-apaar-agrawal-associate-architect-middle-left-portrait-3-avani-khurana-junior-architect-bottom-middle-portrait-4-ishan-shukla-site-architect-middle-center-portrait-5-maitreyi-rathore-project-manager-bottom-right-portrait-6-chahat-suneja-interior-architect-bottom-left-portrait-7-auditya-sheoran-3d-visualiser-middle-right-portrait-each-team-member-card-must-use-the-individually-cropped-portrait-extracted-from-the-uploaded-group-photo-as-their-profile-image-rendered-in-the-existing-circular-rounded-frame-retain-all-existing-card-styling-bold-serif-name-light-sans-serif-italic-designation-gold-accent-treatments-hover-effects-and-the-4-column-desktop-3-column-large-tablet-2-column-tablet-1-column-mobile-grid-layout",
+      "title": "Update the Team section (Team.tsx, corresponding to XPath /html[1]/body[1]/div[1]/div[1]/section[7]/section[1]) to display the following 7 real team members with their actual names, designations, and individual portrait images extracted from the uploaded group photo (image.png):\n1. Advait Bansal — Principal Architect (top-left portrait in uploaded image)\n2. Apaar Agrawal — Associate Architect (middle-left portrait)\n3. Avani Khurana — Junior Architect (bottom-middle portrait)\n4. Ishan Shukla — Site Architect (middle-center portrait)\n5. Maitreyi Rathore — Project Manager (bottom-right portrait)\n6. Chahat Suneja — Interior Architect (bottom-left portrait)\n7. Auditya Sheoran — 3D Visualiser (middle-right portrait)\n\nEach team member card must use the individually cropped portrait extracted from the uploaded group photo as their profile image, rendered in the existing circular/rounded frame. Retain all existing card styling: bold serif name, light sans-serif italic designation, gold accent treatments, hover effects, and the 4-column desktop / 3-column large tablet / 2-column tablet / 1-column mobile grid layout.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-team-section-team-tsx-to-replace-all-7-team-member-portrait-images-with-the-newly-uploaded-photos-mapped-in-order-member-1-advait-bansal-01-png-member-2-apaar-agrawal-02-png-member-3-avani-khurana-03-png-member-4-ishan-shukla-04-png-member-5-maitreyi-rathore-05-png-member-6-chahat-suneja-06-png-member-7-auditya-sheoran-07-png-all-photos-must-be-saved-to-frontend-public-assets-generated-and-referenced-as-static-assets-retain-all-existing-card-styling-circular-rounded-portrait-frames-bold-serif-name-light-sans-serif-italic-designation-gold-accent-treatments-hover-effects-and-the-responsive-grid-layout",
+      "title": "Update the Team section (Team.tsx) to replace all 7 team member portrait images with the newly uploaded photos mapped in order: member 1 (Advait Bansal) → 01.png, member 2 (Apaar Agrawal) → 02.png, member 3 (Avani Khurana) → 03.png, member 4 (Ishan Shukla) → 04.png, member 5 (Maitreyi Rathore) → 05.png, member 6 (Chahat Suneja) → 06.png, member 7 (Auditya Sheoran) → 07.png. All photos must be saved to frontend/public/assets/generated/ and referenced as static assets. Retain all existing card styling: circular/rounded portrait frames, bold serif name, light sans-serif italic designation, gold accent treatments, hover effects, and the responsive grid layout.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-process-the-uploaded-firm-logo-image-1-png-the-gold-geometric-house-building-mark-by-removing-its-white-background-so-it-renders-as-a-transparent-background-png-integrate-this-logo-into-the-navbar-left-side-alongside-or-replacing-the-aevum-atelier-wordmark-text-the-footer-alongside-the-wordmark-and-the-hero-section-above-or-alongside-the-studio-name-wherever-it-fits-the-existing-minimal-luxury-aesthetic-the-logo-must-be-saved-to-frontend-public-assets-generated-logo-transparent-png-and-rendered-as-a-static-asset-logo-size-should-be-proportional-and-not-visually-dominant-treat-it-as-a-refined-brand-mark",
+      "title": "Process the uploaded firm logo (image-1.png — the gold geometric house/building mark) by removing its white background so it renders as a transparent-background PNG. Integrate this logo into the Navbar (left side, alongside or replacing the AEVUM ATELIER wordmark text), the Footer (alongside the wordmark), and the Hero section (above or alongside the studio name) wherever it fits the existing minimal luxury aesthetic. The logo must be saved to frontend/public/assets/generated/logo-transparent.png and rendered as a static asset. Logo size should be proportional and not visually dominant — treat it as a refined brand mark.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-studio-address-in-the-contact-section-contact-tsx-from-the-current-placeholder-address-to-the-real-address-a-111-sector-55-gurugram-haryana-this-update-must-apply-to-the-address-display-element-within-the-contact-section-s-contact-detail-rows",
+      "title": "Update the studio address in the Contact section (Contact.tsx) from the current placeholder address to the real address: 'A/111, Sector 55, Gurugram, Haryana'. This update must apply to the address display element within the Contact section's contact detail rows.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Hero section: full-screen deep green background with geometric pattern, AEVUM ATELIER serif title, 'Built for Eternity' tagline, gold divider, and 'View Our Work' CTA button with fade-in animation",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "About section: split layout with architectural arch image on left and philosophical brand text on right, textured white background",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Specialisation section: deep green background grid of 4 blocks with gold line icons for Hospitality Architecture, Interiors & Experience Design, Longevity & Adaptability Planning, Concept-to-Execution Design",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Featured Projects section: minimal masonry grid showing project name, location, year with gold underline hover effect",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Design Philosophy section: centered warm white layout with large serif quote and gold quotation marks",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Services section: horizontal layout with thin gold separators for Signature 3D Renders, Future-Ready Architectural Design, Architectural Concept Films",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Meet the Team section: clean grid with circular/rounded portrait frames, name and designation, no social media links",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Contact section: deep green background with phone, email, website, Gurugram studio address, gold outlined 'Start a Conversation' button, and embedded minimal map",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Sticky minimal navbar: logo left, About/Work/Services/Team/Contact links right; deep green footer with small logo, copyright, minimal links",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Smooth scroll, fade-in section animations, subtle transitions, elegant hover effects; fully responsive single-column mobile layout with large typography",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Change contact section text color to white",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Update Meet the Team section to support 7 team members with placeholder images for firm members and different/updated member names",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Change hero section CTA button color to white",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Redesign Services section with 'WHAT WE OFFER' heading and 3 services: Architectural Design, Interior Architecture & Spatial Design, Project Coordination & Execution Support — each with detailed scope lists",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Update Meet the Team section with real names and designations: Advait Bansal (Principal Architect), Apaar Agrawal (Associate Architect), Avani Khurana (Junior Architect), Ishan Shukla (Site Architect), Maitreyi Rathore (Project Manager), Chahat Suneja (Interior Architect), Auditya Sheoran (3D Visualiser); extract individual portraits from uploaded group photo",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Replace all team member portrait photos with new uploaded photos (order-wise mapping to team members)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Add firm logo (with white background removed) to navbar and other suitable locations across the site",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Update studio address to 'A/111, Sector 55, Gurugram Haryana' in the Contact section",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "AEVUM ATELIER",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

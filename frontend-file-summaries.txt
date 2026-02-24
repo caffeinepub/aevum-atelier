@@ -1,0 +1,19 @@
+{
+  "frontend/index.html": "HTML entry point with updated page title, SEO meta description, and Google Fonts imports for Cormorant Garamond (serif) and Inter (sans-serif).",
+  "frontend/src/index.css": "Global CSS with OKLCH brand color tokens, Cormorant Garamond/Inter typography, smooth scroll, fade-in animation classes, gold button styles, nav link hover effects, and project name underline animation.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with brand color tokens (deep-green, gold, off-white, charcoal), custom font families (serif/sans), editorial letter-spacing utilities, soft shadows, and fade-up keyframe animations.",
+  "frontend/src/hooks/useIntersectionObserver.ts": "Custom React hook using the Intersection Observer API to detect when elements enter the viewport, returning a ref and isVisible boolean for triggering animations.",
+  "frontend/src/components/AnimatedSection.tsx": "Wrapper component that applies viewport-triggered fade-in animation (opacity + upward translate) using the useIntersectionObserver hook.",
+  "frontend/src/components/Navbar.tsx": "Sticky minimal navbar with the transparent firm logo and AEVUM ATELIER wordmark side-by-side on the left, navigation links on the right, scroll-based background transition, and mobile hamburger menu with full-screen overlay including the logo.",
+  "frontend/src/components/Hero.tsx": "Full-screen hero section with the transparent firm logo displayed above the AEVUM ATELIER heading, deep green background, geometric SVG pattern overlay, staggered fade-in animations, gold divider, white subtext, and CTA button.",
+  "frontend/src/components/About.tsx": "Split two-column about section with architectural image on left, brand philosophy text on right, warm off-white background, and editorial typography hierarchy.",
+  "frontend/src/components/Specialisation.tsx": "Deep green specialisations section with 2×2 grid of four service blocks, each featuring a custom gold SVG line icon, serif heading, and white description text.",
+  "frontend/src/components/FeaturedProjects.tsx": "Featured projects section with CSS columns masonry grid, five project cards with images, project name gold underline hover animation, location, and year.",
+  "frontend/src/components/DesignPhilosophy.tsx": "Centered design philosophy section with large italic serif quote, decorative gold quotation marks, attribution line, and generous editorial white space.",
+  "frontend/src/components/Services.tsx": "Redesigned services section with a vertical three-block layout — Architectural Design (01), Interior Architecture & Spatial Design (02), and Project Coordination & Execution Support (03) — each with a gold number, bold serif title, descriptive paragraph, and a dashed scope list, separated by thin gold horizontal dividers on a warm off-white background.",
+  "frontend/src/components/Team.tsx": "Meet the team section with 7 real firm members using newly uploaded portrait photos (01.png–07.png) mapped in order, with circular frames, bold serif names, italic designations, gold accents, hover effects, and a responsive 1→2→3→4 column grid.",
+  "frontend/src/components/Contact.tsx": "Contact section on deep green background with phone, email, website, and updated real address (A/111, Sector 55, Gurugram, Haryana) using Lucide icons, white text styling, gold CTA button, and SVG map placeholder.",
+  "frontend/src/components/Footer.tsx": "Deep green footer with gold top border, transparent firm logo alongside the AEVUM ATELIER wordmark, minimal navigation links, dynamic copyright year, and caffeine.ai attribution.",
+  "frontend/src/App.tsx": "Main application component assembling all eight sections wrapped in AnimatedSection for viewport fade-in, with Navbar at top and Footer at bottom.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks; no backend queries needed for this static presentational website."
+}

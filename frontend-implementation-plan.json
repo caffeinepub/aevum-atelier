@@ -1,0 +1,71 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update team photos, add firm logo, and update studio address",
+  "requirements": [
+    {
+      "id": "REQ-19",
+      "summary": "Replace all 7 team member portrait images with newly uploaded photos mapped in order (01.png through 07.png) while preserving all existing card styling, circular frames, typography, gold accents, hover effects, and responsive grid layout",
+      "acceptanceCriteria": [
+        "All 7 team member cards display the correct newly uploaded portrait photo matched by order (01.png through 07.png)",
+        "Portrait images are stored in frontend/public/assets/generated/ and served as static assets",
+        "Circular/rounded portrait frames, bold serif names, and italic designations remain unchanged",
+        "Gold accent treatments and hover effects remain intact",
+        "Responsive grid (4-col desktop, 3-col large tablet, 2-col tablet, 1-col mobile) is preserved"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Team.tsx",
+          "operation": "modify",
+          "description": "Update the team member card image sources to use the newly generated portrait files. Replace member 1 (Advait Bansal) image with frontend/public/assets/generated/team-advait.dim_400x400.png, member 2 (Apaar Agrawal) with frontend/public/assets/generated/team-apaar.dim_400x400.png, member 3 (Avani Khurana) with frontend/public/assets/generated/team-avani.dim_400x400.png, member 4 (Ishan Shukla) with frontend/public/assets/generated/team-ishan.dim_400x400.png, member 5 (Maitreyi Rathore) with frontend/public/assets/generated/team-maitreyi.dim_400x400.png, member 6 (Chahat Suneja) with frontend/public/assets/generated/team-chahat.dim_400x400.png, and member 7 (Auditya Sheoran) with frontend/public/assets/generated/team-auditya.dim_400x400.png. Preserve all existing markup structure, class names, circular portrait styling, bold serif names, italic designations, gold accent lines, hover effects, and the responsive grid layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "summary": "Integrate the transparent-background firm logo into Navbar (left side), Footer (alongside wordmark), and Hero section (above or alongside studio name) as a refined brand mark that fits the minimal luxury aesthetic",
+      "acceptanceCriteria": [
+        "The firm logo (gold geometric mark) is displayed with a transparent background — no white box visible",
+        "Logo appears in the Navbar on the left side alongside or replacing the wordmark text",
+        "Logo appears in the Footer alongside the copyright/wordmark area",
+        "Logo appears in the Hero section in a suitable position (e.g., above the AEVUM ATELIER heading)",
+        "Logo is stored at frontend/public/assets/generated/logo-transparent.png and served as a static asset",
+        "Logo renders correctly on both deep green (#1F3A2E) and off-white (#F5F2ED) backgrounds due to transparent background",
+        "Logo size is proportional — not oversized or visually dominant"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navbar.tsx",
+          "operation": "modify",
+          "description": "Add the transparent firm logo (frontend/public/assets/generated/logo-transparent.dim_400x300.png) to the left side of the navigation bar, either alongside or replacing the 'AEVUM ATELIER' wordmark text. Use an img tag with appropriate sizing classes to ensure the logo is proportional (suggested max height: 2rem or 32px) and fits the minimal luxury aesthetic. Ensure the logo renders cleanly against both the transparent initial state and the light scrolled background of the navbar. Maintain all existing navigation links, mobile menu toggle, and scroll behavior."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Add the transparent firm logo (frontend/public/assets/generated/logo-transparent.dim_400x300.png) to the Footer component alongside the copyright/wordmark area. Position the logo near the studio name or copyright text, using an img tag with proportional sizing (suggested max height: 2rem or 32px) to serve as a refined brand mark. Ensure the logo renders cleanly on the footer's background. Preserve all existing footer links, copyright notice, and caffeine.ai attribution."
+        },
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Add the transparent firm logo (frontend/public/assets/generated/logo-transparent.dim_400x300.png) to the Hero section in a suitable position above or alongside the 'AEVUM ATELIER' studio name heading. Use an img tag with proportional sizing (suggested max height: 3rem or 48px for hero prominence) to serve as a refined brand mark. Ensure the logo renders cleanly against the dark green background (#1F3A2E) and fits harmoniously with the existing fade-in animation, tagline, gold divider, subtext paragraph, and CTA button. Maintain all existing hero section content and animations."
+        }
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "summary": "Update the studio address in the Contact section from the current placeholder to the real address: 'A/111, Sector 55, Gurugram, Haryana'",
+      "acceptanceCriteria": [
+        "The Contact section displays the address 'A/111, Sector 55, Gurugram, Haryana'",
+        "No other contact details (phone, email, website) are altered",
+        "Address text color and styling remain consistent with the existing white/gold Contact section design"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Contact.tsx",
+          "operation": "modify",
+          "description": "Update the address display element within the Contact section's contact detail rows to show the real studio address: 'A/111, Sector 55, Gurugram, Haryana'. Replace the current placeholder address text while preserving the Lucide icon, white text label styling, and all existing layout for the phone, email, website, and address rows. Do not alter any other contact details or the gold CTA button."
+        }
+      ]
+    }
+  ]
+}
